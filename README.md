@@ -3,11 +3,11 @@
 Jev-inspired decision model. Typed questions in, calibrated probabilities out, one forward pass.
 
 <p>
-  <a href="https://github.com/jaredpalmer/kev/actions/workflows/ci.yml"><img alt="CI" src="https://img.shields.io/github/actions/workflow/status/jaredpalmer/kev/ci.yml?style=for-the-badge&labelColor=000000" height="28"></a>
-  <a href="https://huggingface.co/collections/jaredpalmer/kev-6aad9d0ea49f2589665e07cd"><img alt="Weights: kev-0.5b · 0.6b · 4b · 8b" src="https://img.shields.io/badge/WEIGHTS-0.5b%20%C2%B7%200.6b%20%C2%B7%204b%20%C2%B7%208b-0a0a0a.svg?style=for-the-badge&labelColor=000000" height="28"></a>
-  <a href="https://huggingface.co/datasets/jaredpalmer/kev-suites"><img alt="Frozen eval suites" src="https://img.shields.io/badge/EVAL%20SUITES-frozen-0a0a0a.svg?style=for-the-badge&labelColor=000000" height="28"></a>
-  <a href="PLAN.md"><img alt="Research log" src="https://img.shields.io/badge/RESEARCH%20LOG-PLAN.md-0a0a0a.svg?style=for-the-badge&labelColor=000000" height="28"></a>
-  <a href="LICENSE"><img alt="License: Apache-2.0" src="https://img.shields.io/badge/license-Apache--2.0-0a0a0a.svg?style=for-the-badge&labelColor=000000" height="28"></a>
+  <a href="https://github.com/jaredpalmer/kev/actions/workflows/ci.yml"><img alt="CI" src="docs/assets/badges/pill-ci.svg" height="28"></a>
+  <a href="https://huggingface.co/collections/jaredpalmer/kev-6aad9d0ea49f2589665e07cd"><img alt="Weights: kev-0.5b · 0.6b · 4b · 8b" src="docs/assets/badges/pill-weights.svg" height="28"></a>
+  <a href="https://huggingface.co/datasets/jaredpalmer/kev-suites"><img alt="Frozen eval suites" src="docs/assets/badges/pill-eval-suites.svg" height="28"></a>
+  <a href="PLAN.md"><img alt="Research log" src="docs/assets/badges/pill-research-log.svg" height="28"></a>
+  <a href="LICENSE"><img alt="License: Apache-2.0" src="docs/assets/badges/pill-license.svg" height="28"></a>
 </p>
 
 ![kev playground](docs/playground.png)
